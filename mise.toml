@@ -1,0 +1,5 @@
+[tools]
+python = "3.11" # Or whatever version the tutorial suggests
+
+[env]
+_.python.venv = { path = ".venv", create = true, uv_create_args = ["--seed"] }

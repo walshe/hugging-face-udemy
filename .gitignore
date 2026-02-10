@@ -1,0 +1,90 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+.python-version
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Notebook outputs and checkpoints
+*.sqlite
+
+# Hugging Face / model artifacts (safetensors, pytorch weights, adapters, optimizer states)
+**/*.safetensors
+**/adapter_model.safetensors
+**/pytorch_model*.bin
+**/model*.bin
+**/optimizer.pt
+**/scheduler.pt
+**/rng_state.pth
+**/trainer_state.json
+**/adapter_config.json
+
+# Training outputs / checkpoints
+train_output/
+output_dir/
+outputs/
+checkpoint-*/
+checkpoint*/
+
+# Datasets, caches and large data files
+dataset/
+data/
+cache/
+*.jsonl
+*.parquet
+*.csv
+*.tsv
+
+# PyTorch / Tensor save files
+*.pt
+*.pth
+
+# Logs
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+~$*
+
+# IDE/editor
+.vscode/
+.idea/
+
+# Hugging Face CLI/cache folders that might appear in repo working dirs
+.cache/
+huggingface_hub/
+
+# Explicitly ignore model and dataset folders present in this workspace
+reuters-gpt2-text-gen/
+bart-cnn-samsum-peft/
+bart-cnn-samsum-finetuned/
+dataset/
+
+# Common exported dataset/train files you might have created
+train.jsonl
+valid.jsonl
+test.jsonl
+
+# Common archive files
+dataset.zip
+
+# Environment and developer caches
+.env
+.mypy_cache/
+.pytest_cache/
+.coverage
